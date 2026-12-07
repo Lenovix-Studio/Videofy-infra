@@ -9,3 +9,7 @@
 - fitur O: Loop/Ulangi Video (Tombol untuk mengulang video yang sama secara terus-menerus)
 - fitur P: Reorder Playlist (Fitur drag-and-drop untuk mengatur ulang urutan video di dalam playlist)
 - fitur R: Animasi Thumbnail (Backend secara otomatis men-generate file GIF berdurasi 3 detik sebagai thumbnail animasi saat card di-hover)
+
+> Powerfull Feature
+- grab title and desc from web scrapping:
+    - www.po-kaki-to.com
